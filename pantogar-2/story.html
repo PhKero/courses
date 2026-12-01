@@ -1,0 +1,488 @@
+﻿<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <!-- Created using Storyline 360 x64 - http://www.articulate.com  -->
+  <!-- version: 3.129.38633.0 -->
+  <title>Pantogar Lecture 2</title>
+  <meta http-equiv="x-ua-compatible" content="IE=edge"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,shrink-to-fit=no,minimal-ui"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <style>
+    html, body { height: 100%; padding: 0; margin: 0 }
+    #app { height: 100%; width: 100%; }
+  </style>
+
+  <script>
+    window.DS = {};
+    window.globals = {
+      DATA_PATH_BASE: '',
+      HAS_FRAME: true,
+      HAS_SLIDE: true,
+
+      lmsPresent: false,
+      tinCanPresent: false,
+      cmi5Present: false,
+      aoSupport: false,
+      scale: 'Scaled',
+      captureRc: false,
+      browserSize: 'optimal',
+      bgColor: '#FFFFFF',
+      features: 'DropInBase,EngagePromiseUpgrade,FinalPromiseUpgrade,JsInteractions,Localization,PlayerMemoryEnhancements,SlideLevelScale,SlidePromiseUpgrade,StartupPromiseUpgrade,ViewPromiseUpgrade',
+      themeName: 'unified',
+      preloaderColor: '#8C8C8C',
+      suppressAnalytics: false,
+      productChannel: 'stable',
+      publishSource: 'storyline',
+      aid: 'aid|7dd6c8fb-13e4-5a55-8767-0a01993cc501',
+      cid: '51e03208-a3a0-4dff-8a24-61dbae9ee03d',
+      playerVersion: '3.129.38633.0',
+      publishTimestamp: '2026-11-11T11:54:02.0466427Z',
+      maxIosVideoElements: 10,
+      connectionSettings: { message: 'You%20are%20offline.%20Trying%20to%20reconnect...', useDarkTheme: true, mode: 'disabled' },
+      hasFeature: function(feature) {
+        return this.features.split(',').includes(feature);
+      },
+      
+      parseParams: function(qs) {
+        if (window.globals.parsedParams != null) {
+          return window.globals.parsedParams;
+        }
+        qs = (qs || window.location.search.substr(1)).split('+').join(' ');
+        var params = {},
+            tokens,
+            re = /[?&]?([^=]+)=([^&]*)/g;
+
+        while (tokens = re.exec(qs)) {
+          params[decodeURIComponent(tokens[1]).trim()] =
+            decodeURIComponent(tokens[2]).trim();
+        }
+        window.globals.parsedParams = params;
+        return params;
+      }
+
+    };
+
+    if (window.flagsUnderTest != null) {
+      window.globals.features = window.flagsUnderTest.reduce((accum, feature) => {
+        if (!accum.includes(feature)) {
+          accum.push(feature);
+        }
+        return accum;
+      }, window.globals.features.split(',')).join();
+    }
+  </script>
+  <script>
+    var isIe11 = ('ActiveXObject' in window || window.MSBlobBuilder != null)
+      && window.msCrypto != null && !window.ActiveXObject;
+    if (isIe11) {
+      window.globals.unsupportedBrowser = true;
+      document.write(atob('PHN0eWxlPg0KICBAZm9udC1mYWNlIHsNCiAgICBmb250LWZhbWlseTogIk9wZW4gU2FucyBGdWxsIjsNCiAgICBmb250LXN0eWxlOiBub3JtYWw7DQogICAgZm9udC13ZWlnaHQ6IDQwMDsNCiAgICBzcmM6IHVybCgiLi9odG1sNS9saWIvc3R5bGVzaGVldHMvbW9iaWxlLWZvbnRzL29wZW4tc2Fucy1yZWd1bGFyLndvZmYiKSBmb3JtYXQoIndvZmYiKTsNCiAgfQ0KDQogICogew0KICAgIG1hcmdpbjogMDsNCiAgICBwYWRkaW5nOiAwOw0KICB9DQoNCiAgYm9keSwNCiAgaHRtbCB7DQogICAgYmFja2dyb3VuZDogYmxhY2s7DQogICAgY29sb3I6IHdoaXRlOw0KICAgIGZvbnQtZmFtaWx5OiAiT3BlbiBTYW5zIEZ1bGwiLCBzYW5zLXNlcmlmOw0KICAgIGZvbnQtc2l6ZTogMTZweDsNCiAgICBoZWlnaHQ6IDEwMCU7DQogICAgdGV4dC1hbGlnbjogY2VudGVyOw0KICAgIG92ZXJmbG93OiBoaWRkZW47DQogIH0NCg0KICAuc2xpZGUtbG9hZGVyIHsNCiAgICBkaXNwbGF5OiBub25lOw0KICB9DQoNCiAgLm1vYmlsZS1zdGFydC1jb3Vyc2UtdGl0bGUgew0KICAgIGZvbnQtc2l6ZTogMjlweDsNCiAgICBwYWRkaW5nLWJvdHRvbTogMzMuNzVweDsNCiAgICBwYWRkaW5nLXRvcDogMzMuNzVweDsNCiAgICB0ZXh0LXNoYWRvdzogNHB4IDRweCAyNXB4IHJnYigwLCAwLCAwLCAuMyk7DQogICAgY29sb3I6ICNlOGU4ZTg7DQogICAgei1pbmRleDogOTk5Ow0KICB9DQoNCiAgcCB7DQogICAgZm9udC1zaXplOiAxLjFlbTsNCiAgfQ0KDQogIHNwYW4gew0KICAgIGhlaWdodDogMTAwJTsNCiAgICB2ZXJ0aWNhbC1hbGlnbjogbWlkZGxlOw0KICAgIGRpc3BsYXk6IGlubGluZS1ibG9jazsNCiAgfQ0KDQogIC5jb250ZW50IHsNCiAgICBiYWNrZ3JvdW5kOiAjMDAwOw0KICAgIHRleHQtYWxpZ246IGxlZnQ7DQogICAgZm9udC1zaXplOiAxNXB4Ow0KICAgIGNvbG9yOiAjYWFhOw0KICAgIHdpZHRoOiA4MCU7DQogICAgbWF4LXdpZHRoOiA1MzVweDsNCiAgICB2ZXJ0aWNhbC1hbGlnbjogbWlkZGxlOw0KICAgIGRpc3BsYXk6IGlubGluZS1ibG9jazsNCiAgfQ0KDQogIC5idG4tY29udGFpbiB7DQogICAgcG9zaXRpb246IHJlbGF0aXZlOw0KICAgIG1hcmdpbi10b3A6IDNlbTsNCiAgICB0ZXh0LWFsaWduOiBjZW50ZXI7DQogIH0NCg0KICAuaWUxMS13YXJuIHAgYSB7DQogICAgY29sb3I6ICM1ZGIwZmYgIWltcG9ydGFudDsNCiAgICB0ZXh0LWRlY29yYXRpb246IHVuZGVybGluZSAhaW1wb3J0YW50Ow0KICB9DQoNCiAgYS5sZWFybiB7DQogICAgcG9zaXRpb246IHJlbGF0aXZlOw0KICAgIGZsb2F0OiBsZWZ0Ow0KICAgIG1hcmdpbi1yaWdodDogMmVtOw0KICAgIGRpc3BsYXk6IGlubGluZS1ibG9jazsNCiAgICBib3JkZXI6IDFweCBzb2xpZCB3aGl0ZTsNCiAgICBjb2xvcjogYmxhY2sgIWltcG9ydGFudDsNCiAgICB0ZXh0LWRlY29yYXRpb246IG5vbmU7DQogICAgcGFkZGluZzogLjVlbTsNCiAgICBwYWRkaW5nOiAxOHB4Ow0KICAgIHBhZGRpbmctbGVmdDogNTBweDsNCiAgICBwYWRkaW5nLXJpZ2h0OiAzMHB4Ow0KICAgIGJhY2tncm91bmQ6ICNmZmY7DQogICAgYm9yZGVyLXJhZGl1czogNDBweDsNCiAgICBjdXJzb3I6IHBvaW50ZXI7DQogIH0NCg0KICBhLmxlYXJuOmFmdGVyIHsNCiAgICBjb250ZW50OiAiIjsNCiAgICBwb3NpdGlvbjogYWJzb2x1dGU7DQogICAgcG9pbnRlci1ldmVudHM6IG5vbmU7DQogICAgbGVmdDogMjBweDsNCiAgICB0b3A6IDUwJTsNCiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoLTUwJSk7DQogICAgd2lkdGg6IDA7DQogICAgaGVpZ2h0OiAwOw0KICAgIGJvcmRlci1zdHlsZTogc29saWQ7DQogICAgYm9yZGVyLXdpZHRoOiA5cHggMCA5cHggMTVweDsNCiAgICBib3JkZXItY29sb3I6IHRyYW5zcGFyZW50IHRyYW5zcGFyZW50IHRyYW5zcGFyZW50ICM2ZTZlNmU7DQogICAgY2xlYXI6IGJvdGg7DQogIH0NCg0KICAuaWUxMS13YXJuIHsNCiAgICBwb3NpdGlvbjogZml4ZWQ7DQogICAgd2lkdGg6IDEwMCU7DQogICAgaGVpZ2h0OiAxMDAlOw0KICAgIGJhY2tncm91bmQ6IGJsYWNrOw0KICB9DQo8L3N0eWxlPg0KDQo8ZGl2IGNsYXNzPSJpZTExLXdhcm4iPg0KICA8c3Bhbj48L3NwYW4+DQogIDxkaXYgY2xhc3M9ImNvbnRlbnQiPg0KICAgIDxkaXYgY2xhc3M9Im1vYmlsZS1zdGFydC1jb3Vyc2UtdGl0bGUiPkVuZCBvZiBTdXBwb3J0IGZvciBJbnRlcm5ldCBFeHBsb3JlciAxMTwvZGl2Pg0KICAgIDxwPkZvbGxvd2luZyBNaWNyb3NvZnQncyBsZWFkLCB3ZSBlbmRlZCBzdXBwb3J0IGZvciBJbnRlcm5ldCBFeHBsb3JlciAxMSAoSUUxMSkuDQogICAgICBBcyBvZiBKdWx5IDIwMjIsIHlvdSBjYW4gbm8gbG9uZ2VyIHZpZXcgUmlzZSAzNjAsIFN0b3J5bGluZSAzNjAsIG9yIFN0dWRpbyAzNjANCiAgICAgIGNvdXJzZXMgaW4gSUUxMS4gVXNlIHRoZSBsYXRlc3QgdmVyc2lvbiBvZiBhIHN1cHBvcnRlZCBicm93c2VyIC0NCiAgICAgIDxhIGhyZWY9Imh0dHBzOi8vd3d3Lmdvb2dsZS5jb20vY2hyb21lL2Rvd25sb2Fkcy8iIHRhcmdldD0iX2JsYW5rIj5Hb29nbGUgQ2hyb21lPC9hPiwNCiAgICAgIDxhIGhyZWY9Imh0dHBzOi8vd3d3Lm1pY3Jvc29mdC5jb20vZW4tdXMvZWRnZSIgdGFyZ2V0PSJfYmxhbmsiPk1pY3Jvc29mdCBFZGdlPC9hPiwNCiAgICAgIG9yDQogICAgICA8YSBocmVmPSJodHRwczovL3d3dy5tb3ppbGxhLm9yZy9lbi1VUy9maXJlZm94L25ldy8iIHRhcmdldD0iX2JsYW5rIj5Nb3ppbGxhIEZpcmVmb3g8L2E+Lg0KICAgIDwvcD4NCiAgICA8ZGl2IGNsYXNzPSJidG4tY29udGFpbiI+DQogICAgICA8YSBjbGFzcz0ibGVhcm4iIGhyZWY9Imh0dHBzOi8vYXJ0aWN1bGF0ZS5jb20vc3VwcG9ydC9hcnRpY2xlL0VuZC1vZi1TdXBwb3J0LWZvci1JbnRlcm5ldC1FeHBsb3Jlci0xMSINCiAgICAgICAgdGFyZ2V0PSJfYmxhbmsiPkxlYXJuIE1vcmU8L2E+DQogICAgPC9kaXY+DQogIDwvZGl2Pg0KPC9kaXY+DQo='));
+    }
+  </script>
+
+  <script>
+    if (window.globals.hasFeature('Localization')) {
+      
+      
+    }
+  </script>
+
+  
+  
+  <script>window.THREE = { };</script>
+  <script src='html5/lib/hls/hls.min.js' type=text/javascript></script>
+</head>
+<body style="background: #FFFFFF" class="cs-HTML theme-unified">
+  <!-- 360 -->
+  <script>!function(){var e,i=/iPhone/i,o=/iPod/i,n=/iPad/i,t=/\biOS-universal(?:.+)Mac\b/i,r=/\bAndroid(?:.+)Mobile\b/i,a=/Android/i,d=/(?:SD4930UR|\bSilk(?:.+)Mobile\b)/i,p=/Silk/i,l=/Windows Phone/i,u=/\bWindows(?:.+)ARM\b/i,b=/BlackBerry/i,s=/BB10/i,c=/Opera Mini/i,f=/\b(CriOS|Chrome)(?:.+)Mobile/i,h=/Mobile(?:.+)Firefox\b/i,v=function(e){return void 0!==e&&"MacIntel"===e.platform&&"number"==typeof e.maxTouchPoints&&e.maxTouchPoints>1&&"undefined"==typeof MSStream};e=function(e){var m={userAgent:"",platform:"",maxTouchPoints:0};e||"undefined"==typeof navigator?"string"==typeof e?m.userAgent=e:e&&e.userAgent&&(m={userAgent:e.userAgent,platform:e.platform,maxTouchPoints:e.maxTouchPoints||0}):m={userAgent:navigator.userAgent,platform:navigator.platform,maxTouchPoints:navigator.maxTouchPoints||0};var g=m.userAgent,y=g.split("[FBAN");void 0!==y[1]&&(g=y[0]),void 0!==(y=g.split("Twitter"))[1]&&(g=y[0]);var A=function(e){return function(i){return i.test(e)}}(g),w={apple:{phone:A(i)&&!A(l),ipod:A(o),tablet:!A(i)&&(A(n)||v(m))&&!A(l),universal:A(t),device:(A(i)||A(o)||A(n)||A(t)||v(m))&&!A(l)},amazon:{phone:A(d),tablet:!A(d)&&A(p),device:A(d)||A(p)},android:{phone:!A(l)&&A(d)||!A(l)&&A(r),tablet:!A(l)&&!A(d)&&!A(r)&&(A(p)||A(a)),device:!A(l)&&(A(d)||A(p)||A(r)||A(a))||A(/\bokhttp\b/i)},windows:{phone:A(l),tablet:A(u),device:A(l)||A(u)},other:{blackberry:A(b),blackberry10:A(s),opera:A(c),firefox:A(h),chrome:A(f),device:A(b)||A(s)||A(c)||A(h)||A(f)},any:!1,phone:!1,tablet:!1};return w.any=w.apple.device||w.android.device||w.windows.device||w.other.device,w.phone=w.apple.phone||w.android.phone||w.windows.phone,w.tablet=w.apple.tablet||w.android.tablet||w.windows.tablet,w}(),"object"==typeof exports&&"undefined"!=typeof module?module.exports=e:"function"==typeof define&&define.amd?define((function(){return e})):this.isMobile=e}();
+    window.isMobile.apple.tablet = window.isMobile.apple.tablet ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    window.isMobile.apple.device = window.isMobile.apple.device || window.isMobile.apple.tablet;
+    window.isMobile.tablet = window.isMobile.tablet || window.isMobile.apple.tablet;
+    window.isMobile.any = window.isMobile.any || window.isMobile.apple.tablet;
+  </script>
+
+  <div id="focus-sink" tabindex="-1"></div>
+
+  <div id="preso"></div>
+  <script>
+    (function() {
+
+      var classTypes = [ 'desktop', 'mobile', 'phone', 'tablet' ];
+
+      var addDeviceClasses = function(prefix, testObj) {
+        var curr, i;
+        for (i = 0; i < classTypes.length; i++) {
+          curr = classTypes[i];
+          if (testObj[curr]) {
+            document.body.classList.add(prefix + curr);
+          }
+        }
+      };
+
+      var params = window.globals.parseParams(),
+          isDevicePreview = params.devicepreview === '1',
+          isPhoneOverride = params.deviceType === 'phone' || (isDevicePreview && params.phone == '1'),
+          isTabletOverride = (params.deviceType === 'tablet' || isDevicePreview) && !isPhoneOverride,
+          isMobileOverride = isPhoneOverride || isTabletOverride;
+
+      var deviceView = {
+        desktop: !window.isMobile.any && !isMobileOverride,
+        mobile: window.isMobile.any || isMobileOverride,
+        phone: isPhoneOverride || (window.isMobile.phone && !isTabletOverride),
+        tablet: isTabletOverride || window.isMobile.tablet
+      };
+
+      window.globals.deviceView = deviceView;
+      window.isMobile.desktop = !window.isMobile.any;
+      window.isMobile.mobile = window.isMobile.any;
+
+      addDeviceClasses('view-', deviceView);
+
+    })();
+  </script>
+  
+  <script src='story_content/triggers.js' type=text/javascript></script>
+<script src='story_content/user.js' type=text/javascript></script>
+  <div class="slide-loader"></div>
+
+  <script>
+    var doc = document, loader = doc.body.querySelector('.slide-loader'); [ 1, 2, 3 ].forEach(function(n) { var d = doc.createElement('div'); d.style.backgroundColor = window.globals.preloaderColor; d.classList.add('mobile-loader-dot'); d.classList.add('dot' + n); loader.appendChild(d); });
+  </script>
+
+  <div class="mobile-load-title-overlay" style="display: none">
+    <div class="mobile-load-title">Pantogar Lecture 2</div>
+  </div>
+
+  <div class="mobile-chrome-warning"></div>
+
+  
+<style>
+  .warn-connection-dialog {
+    display: none;
+    background: transparent;
+    pointer-events: all;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+  }
+
+  .warn-connection-content {
+    pointer-events: all;
+    border-radius: 4px;
+    background: white;
+    border: 1px solid #E7E7E7;
+    color: #333333;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+    transition: all 150ms ease-out;
+    position: absolute;
+    white-space: nowrap;
+  }
+
+  .view-phone.is-landscape .warn-connection-content {
+    left: 23px;
+    bottom: 23px;
+  }
+
+  .view-tablet.is-landscape .warn-connection-content {
+    left: 50%;
+    top: 20px;
+    transform: translateX(-50%);
+  }
+
+  .view-mobile.is-portrait .warn-connection-content {
+    transform: translate(-50%, calc(-100% - 15px));
+  }
+
+  .warn-connection-content p {
+    display: inline-block;
+    margin: 0 8px 0 0;
+    line-height: 33px;
+    font-size: 11px;
+  }
+
+  .warn-connection-content svg {
+    position: relative;
+    vertical-align: middle;
+    margin: 0 2px 2px 8px;
+  }
+
+  .view-desktop .warn-connection-content {
+    left: 1.5em;
+    bottom: 1.5em;
+  }
+
+  .view-desktop .warn-connection-content p {
+    font-size: 1.1em;
+  }
+
+  .is-offline .warn-connection-dialog {
+    display: block;
+  }
+
+  .is-offline .cs-panel * {
+    pointer-events: none !important;
+  }
+
+  .is-offline .cs-panel {
+    pointer-events: all !important;
+  }
+
+  .is-offline #nav-controls * {
+    pointer-events: none !important;
+  }
+
+  .is-offline #nav-controls {
+    pointer-events: all !important;
+  }
+</style>
+
+<div class="warn-connection-dialog" role="alertdialog" aria-modal="true" tabindex="0" aria-labelledby="warn-connection-message">
+  <div class="warn-connection-content">
+    <svg width="17" height="15" viewBox="0 0 17 15" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#8F0000" stroke="white" d="M16.07,12.98 L15.88,12.23 L9.51,1.21 C8.97,0.26,7.6,0.26,7.06,1.21 L0.69,12.23 C0.15,13.16,0.81,14.36,1.91,14.36 H14.65 C15.47,14.36,16.05,13.7,16.07,12.98 Z"/>
+      <path fill="white" stroke="white" d="M8.58,5.5 C8.35,5.28,8.5,5.35,8.21,5.32 C8.09,5.35,7.97,5.49,7.96,5.67 C7.97,5.79,7.98,5.92,7.98,6.04 L7.98,6.04 C7.99,6.17,8,6.31,8.01,6.43 L8.01,6.44 C8.03,6.92,8.06,7.41,8.09,7.9 L8.09,7.9 C8.12,8.39,8.14,8.88,8.17,9.37 C8.17,9.39,8.18,9.42,8.2,9.44 C8.23,9.46,8.25,9.47,8.28,9.47 C8.31,9.47,8.34,9.46,8.35,9.44 C8.37,9.43,8.38,9.4,8.39,9.35 L8.39,9.34 C8.39,9.24,8.4,9.15,8.4,9.05 L8.4,9.05 C8.41,8.96,8.41,8.86,8.42,8.75 C8.43,8.44,8.45,8.12,8.47,7.81 L8.47,7.81 C8.49,7.49,8.51,7.18,8.53,6.87 C8.55,6.46,8.56,6.05,8.59,5.64 L8.6,5.62 C8.6,5.57,8.59,5.53,8.58,5.5 L8.21,5.32 Z"/>
+      <circle fill="white" stroke="white" cx="8.3" cy="11.35" r="0.3"/>
+    </svg>
+    <p id="warn-connection-message">You are offline. Trying to reconnect...</p>
+  </div>
+</div>
+
+<script>
+  (function() {
+    window.DS.connection = {
+      warningShown: false,
+      assets: {},
+      loadingAssetGroup: false,
+      retryDelay: 500
+    };
+
+    var connectionSettings = window.globals.connectionSettings || {};
+
+    var useConnectionMessages = window.AbortController != null &&
+      window.location.protocol != 'file:' &&
+      connectionSettings.mode === 'normal';
+
+    window.DS.connection.useConnectionMessages = useConnectionMessages;
+
+    var assetCount = 0;
+    var checkLoadedId;
+
+
+    if (useConnectionMessages && connectionSettings != null) {
+      var contentEl = document.querySelector('.warn-connection-content');
+      var messageEl = contentEl.querySelector('p');
+
+      if (connectionSettings.useDarkTheme) {
+        contentEl.style.borderColor = '#BABBBA';
+        contentEl.style.backgroundColor = '#282828';
+        contentEl.style.color = '#FFFFFF';
+      }
+
+      if (connectionSettings.message != null) {
+        messageEl.textContent = window.decodeURIComponent(connectionSettings.message);
+      }
+    }
+
+    function checkAssetsReady() {
+      for (var i in DS.connection.assets) {
+        if (!DS.connection.assets[i].success) {
+          return false;
+        }
+      }
+      return true;
+    }
+
+    function stopAssetGroup() {
+      if (!useConnectionMessages) { return; }
+
+      assetCount = 0;
+
+      DS.connection.oldAssetGroup = DS.connection.assets;
+      DS.connection.assets = {};
+      DS.connection.loadingAssetGroup = false;
+      clearInterval(checkLoadedId);
+    }
+
+    function startAssetGroup() {
+      if (!useConnectionMessages) { return; }
+      var ticks = 0;
+      clearInterval(checkLoadedId);
+      checkLoadedId = setInterval(function() {
+        var loaded = 0;
+        if (assetCount === 0 && loaded === 0) {
+          clearInterval(checkLoadedId);
+          return;
+        }
+
+        for (var i in DS.connection.assets) {
+          if (DS.connection.assets[i].success) {
+            loaded++;
+          }
+        }
+
+        if (assetCount === loaded && checkAssetsReady()) {
+          for (var i in DS.connection.assets) {
+            if (DS.connection.assets[i].action) {
+              DS.connection.assets[i].action();
+            }
+          }
+          hideWarning();
+          stopAssetGroup();
+        }
+      }, 100)
+    }
+
+    function requiredAsset(url, action, retry, type) {
+      if (!useConnectionMessages) { return; }
+      if (DS.connection.assets[url]) { return; }
+
+      DS.connection.assets[url] = {
+        success: false, action: action, retry: retry, type: type
+      };
+      assetCount = Object.keys(DS.connection.assets).length;
+      if (!DS.connection.loadingAssetGroup) {
+        startAssetGroup();
+      }
+      DS.connection.loadingAssetGroup = true;
+    }
+
+    function assetLoaded(url) {
+      if (!useConnectionMessages) { return; }
+      if (DS.connection.assets[url]) {
+        DS.connection.assets[url].success = true;
+      }
+    }
+
+    function assetFailed(url) {
+      if (!useConnectionMessages) { return; }
+      if (!DS.connection.assets[url]) {
+        if (/\.js$/.test(url) && url.indexOf('transcripts') === -1) {
+          setTimeout(function() {
+            if (DS.connection.lastSlideLoaded != null) {
+              DS.connection.lastSlideLoaded();
+            }
+          }, DS.connection.retryDelay);
+        }
+        return;
+      }
+      if (!DS.connection.warningShown) { showWarning(); }
+      if (DS.connection.assets[url].retry) {
+        setTimeout(function() {
+          if (!DS.connection.assets[url].success) {
+            DS.connection.assets[url].retry()
+          }
+        }, DS.connection.retryDelay);
+      }
+    }
+
+    function hideWarning() {
+      document.body.classList.remove('is-offline');
+      DS.connection.warningShown = false;
+      enableKeys();
+    }
+    DS.connection.hideWarning = hideWarning
+
+    function showWarning(btn) {
+      document.body.classList.add('is-offline')
+      DS.connection.warningShown = true;
+      updateWarningPosition();
+      disableKeys();
+    }
+
+    function updateWarningPosition() {
+      if (!DS.connection.warningShown) {
+        return;
+      }
+
+      var isPortrait = document.body.classList.contains('is-portrait');
+      var isMobile = document.body.classList.contains('view-mobile');
+      var warningEl = document.querySelector('.warn-connection-content');
+
+      if (isPortrait && isMobile) {
+        var slide = document.querySelector('.primary-slide');
+        var slideRect = slide != null
+          ? slide.getBoundingClientRect()
+          : { top: window.innerHeight, left: 0, width: window.innerWidth };
+
+        warningEl.style.top = `${slideRect.top}px`
+        warningEl.style.left = `${slideRect.left + slideRect.width / 2}px`
+      } else {
+        warningEl.style.top = null;
+        warningEl.style.left = null;
+      }
+
+      window.requestAnimationFrame(updateWarningPosition);
+    }
+
+    function onDisableKeyDown(e) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+    }
+
+    function onDisableKeyUp(e) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+    }
+
+    var accStyle = document.createElement('style');
+    var warnDialogEl = document.querySelector('.warn-connection-dialog');
+
+    function disableKeys() {
+      if (DS.views && DS.views.nsStack && DS.views.nsStack.length === 1) {
+        DS.views.nsStack[0].tabReachable = false
+        DS.views.nsStack[0].updateTabIndex(true);
+      }
+
+      accStyle.innerHTML = '.acc-shadow-dom { display: none; }';
+      document.body.appendChild(accStyle);
+
+      warnDialogEl.parentNode.append(warnDialogEl);
+      warnDialogEl.focus();
+    }
+
+    function enableKeys() {
+      accStyle.remove();
+      if (DS.views && DS.views.nsStack && DS.views.nsStack.length === 1 && DS.views.nsStack[0].name === '_frame') {
+        DS.views.nsStack[0].tabReachable = true;
+        DS.views.nsStack[0].updateTabIndex();
+      }
+    }
+
+    // these will all be noops if the feature flag isn't set in
+    // the data and `window.globals.features`
+    DS.connection.requiredAsset = requiredAsset;
+    DS.connection.assetLoaded = assetLoaded;
+    DS.connection.assetFailed = assetFailed;
+    DS.connection.stopAssetGroup = stopAssetGroup;
+    DS.connection.startAssetGroup = startAssetGroup;
+  })();
+</script>
+
+
+  <script>
+    
+    if (window.autoSpider && window.vInterfaceObject) {
+      document.querySelector('.mobile-load-title-overlay').style.display = 'none';
+    }
+  </script>
+
+  
+
+  <link rel="stylesheet" href="html5/data/css/output.min.css" data-noprefix/>
+<script>
+(function(){var L=new Set(["5UhmONv7B9M", "5UigyKYWYsr", "5UxLFWmsV0W", "5V1buPDsF5u", "5V23BD7UtC8", "5V4K5JtutcN", "5VFpLgbOiST", "5VJ31WQ39an", "5VJRxz7LmkD", "5VMaHc5xuNn", "5VRO2UVH1R0", "5VS0mhXbP7w", "5VUGpO9CxZN", "5VVR6UEyrD4", "5VYk1lsRhAo", "5VdAXGGlRQr", "5Vi5LicjOBC", "5VmOdPxPIkQ", "5Vmz8ZZBv08", "5VnobX8xXNa", "5Vo4yflYbxa", "5VsCyADiPEy", "5VxOJ93V4hh", "5VzJAl9KNbi", "5W8msMma2s5", "5WEdYnhj0fH", "5WKZqQU0Z5s", "5WUz7HZvqMy", "5WdWcbPKHiM", "5WgeJUVkvwr", "5WjPLuOLFb9", "5Wjwd9mLmUu", "5Wk6ximJIJ6", "5WmGU6BuCQL", "5WsR5C1wvaw", "5WsjaB0Nyar", "5WuIoWaTXVb", "5X0E1GedCFg", "5X6srdLmunB", "5X9YDNTO0tV", "5XCAobHbUNQ", "5XFpgh5t7gb", "5XHTNanclrV", "5XSPACWAL9d", "5XX336EzJxr", "5XYnWuage8T", "5XpQIt5Nmi8", "5XsVJlxuXNp", "5XyDpjxBWcu", "5Y5A1SacVvq", "5YBS3ScDsls", "5YBuhKOGmUJ", "5YD2xilLr7x", "5YEZfSk9RWx", "5YHUzfQTpAs", "5YKoW57zEhu", "5YNS1Xts1UH", "5YW5AiwVnh4", "5YZlMMKZ3pR", "5YiS7zQzShO", "5YmOCeWRuP0", "5YrhLCrEVaM", "5Yrj7KalK9d", "5Yx9SKK5xE6", "5Z0D2vtuALK", "5ZLIx2dRVWx", "5ZRtXK0n8m1", "5ZWAIpnUOAJ", "5ZWZKtWcudg", "5ZYvrPEnrj5", "5Zdl77HyxLX", "5ZfHjugAdwY", "5ZkIN209q5l", "5ZvGMplvEMH", "5Zz9qmE03jM", "5a6ASgd9GdQ", "5aFdeKZuX9m", "5aOIUwGBd0A", "5aR8yeziQnH", "5aUReRib4uF", "5aXqjbUspC6", "5afICAokngK", "5agTMltXwLc", "5ajrvjPoZF2", "5apwo3Qq6aT", "5aqFi6IaTEq", "5atkyQh0Erk", "5b0Zi38XEC9", "5b6Rg6A16mL", "5bCfKafiPs9", "5bHDRMzvprn", "5bSFqN2vezR", "5bUqJhPC4Rt", "5bWRGWdNoe6", "5bYRpDHcCTQ", "5bYUHaWiMWv", "5bZuTokmVfo", "5bdajni0C6r", "5bePpadJaHC", "5bnKzTDShRz", "5buuPB8CpMM", "5bwO9A4oU7r", "5cBVKBa5Kkv", "5cBglOPrOok", "5cDCVsKFxC7", "5cEhd73BuqQ", "5cG2dnif91z", "5cGrzLQnNCu", "5cGys1FMCWn", "5cLoyxawbC1", "5cScZHzl94R", "5cU1FpLpPev", "5cUAvzMg9Ox", "5ckPukUVE9L", "5cqoiXKPmVt", "5ct0jRHF9AE", "5cvJGCk6WBQ", "5d0Mwuw7OnU", "5d2ZffZ7SwV", "5d671c3Jv2T", "5dMuBrdtL6b", "5ddQmCSwLY4", "5delmaypOWL", "5dgIAwqEIME", "5dhaPBeWP39", "5dvgs24UFwR", "5dxmmeyTCI3", "5dzwv4BzdrI", "5e18C8J22YN", "5e1Y1RqMby8", "5e9mCkPBoZB", "5eC8vMImt7t", "5eGif7X0sy0", "5eLeW2vZU8t", "5ePnf2RtusF", "5eUblV8x0ri", "5eZhi0fVUtx", "5eaxfSV0sKs", "5eb7O6LYKGC", "5eoFjzwcFHY", "5eokbS1RCEh", "5ep5W1zxcBi", "5esn10pcqD9", "5evMSLKIeV4", "5evcZdLLnoE", "5ewIxaKCngb", "5ey4YIdQ9ZP", "5f0QCHIOoOy", "5f3vGoiAw46", "5fDMfkO69VW", "5fGxmKK3lUR", "5fMRWlsijG6", "5fNpuc2a4Xg", "5fQX1RXGJhc", "5fRwF8KguYE", "5fUvLOj73rk", "5fXIQsKmn04", "5fe5rUfM6xs", "5feUfbo11uR", "5fjhyM1bnEr", "5fldD896kZF", "5fw2mWcJePX", "5fwEZM1KJsm", "5fxg1pX1Zsa", "5g3AIxHsxNG", "5g3cRbzDhoe", "5gD8x6SmMGM", "5gGrF0DLv0d", "5gTMPsesDD0", "5gYvQ8SD26t", "5gZgDcaYRkz", "5gbTt0CWYoO", "5gdIgiQ6DAD", "5gdOmfiGa2E", "5gkq6Dft3W1", "5gu0JImuGyE", "5gu5sLNZbXo", "5gxKdmolePs", "5h050ARXv8y", "5h2xdHUvJqK", "5h2yI0Qrt1F", "5hAxixE7sFY", "5hBmQRF6AKJ", "5hLNUdRsTgW", "5hNytMnUGUa", "5hQ1EHvGpeq", "5hZuylRBNEV", "5haMaROi9Tz", "5he9T40ePr8", "5hhNrKZtlM2", "5hlBDGBk9iv", "5hwb7tan3bt", "5hyOEyJ0bQS", "5i05eU1Zi6n", "5i1aOXZntRJ", "5i45KeQysnl", "5i5a3UydAm7", "5i7BUwvciMa", "5iAAAmYJxjV", "5iB0P5p8Lq7", "5iBMxOmAiqw", "5iFPOuqhsz8", "5iKkYvfIIHF", "5iNYWGcXgLI", "5iX8v5k1AG2", "5iYzI8lkXhH", "5ib3kA7CPj8", "5iehBXBQSnB", "5if9zDvInXH", "5ifWGxwb1NR", "5ige2GyGUeL", "5ijiW0I0YgQ", "5ivQOHMAlF0", "5j0NKvcfyXv", "5j0f1DecEpb", "5jANh3EgGP1", "5jBhBiKL0Gp", "5jFT1k9xrAo", "5jJcQTRx8DC", "5jKt99CfS3J", "5jLGFfw0RoL", "5jLu9mNMPQk", "5jPWmJrKrCb", "5jUrXWn9xWv", "5jYsru63SNR", "5jaV7c0LtiD", "5jalxFPwPYI", "5jc3dXeX2z9", "5jg0dNWMUOF", "5jgQmnwnBjA", "5jh5fLCHX6l", "5jmPXv0RvoA", "5jmzqBoPtx3", "5jqEXzJSV68", "5jtuLtAcjeU", "5juQ9NJJkrF", "5jwJMWhFcFF", "5kEfawI3dM2", "5kFr8bXacS9", "5kLNnj84d59", "5kOMwCUKPKS", "5kP7yjSM14Q", "5kQaNsZhhkY", "5kUpn3hY4Gk", "5kWGm97cvh3", "5kZ30tdIRLg", "5kc2rmaNThr", "5kjf0Wsi2s5", "5kjqjPsQX6m", "5kkxdfkmFoi", "5kmHCKPZVt6", "5knYWplzwrv", "5koPhMYu6xo", "5kqHRIyg6ie", "5kqQ92QgZQD", "5kwlgDKxmBM", "5lD2T95pqSt", "5lGWtAmOaQR", "5lJBqCHerrr", "5lJW73D7KGf", "5lJZbsPCZDm", "5lM1FtmVnoI", "5lNpVdgxIXK", "5lTbprLU0Er", "5lblArjnCW2", "5lmBVIoPp5f", "5ln33Em22Qx", "5lo6cpn6st4", "5lqC3JRK9Ig", "5lxemoFfGYS", "5lzlg5jiE67", "5mCl0BjQ09p", "5mHvmVjerzh", "5mSgjczsbai", "5mWWIXSwfKK", "5mbbLmKddDd", "5miIJpfwqMs", "5mnxjzkYJCL", "5mrgKzC7Vp0", "5mwH8PzGbdi", "5mxT5YJ10qL", "5n6xurEYdfA", "5nEHnKvTXww", "5nFYWgC5UQG", "5nHA7Fit2u7", "5nMQJS95IM7", "5nP0cW3OSPh", "5ndxJ4eUNBx", "5njCIOXawd8", "5nrdab4uyry", "5ntm6MpnUbJ", "5nuRPexeLFy", "5nyt0OA1W6j", "5o7CzUFXujb", "5o7IttJ0S9N", "5oL2kJKeHgO", "5oLD6FSBBQq", "5oXc0WKPxcg", "5odEw6Nv5d8", "5oigE9dMOlb", "5ojhw6Oflsu", "5ojjNwRPD78", "5opE7kgC0Jr", "5oqkGCaijxr", "5osgEP7SQ4K", "5ov8GKbjPTH", "5p3YOm8Lw8y", "5p4RyzWftow", "5p4evqLZjvT", "5p4zLTfak89", "5p5SYovcl4I", "5p8kqz7ekBr", "5pJQkTFPh23", "5pPTskgXPsA", "5pVVpVXGVOw", "5pXaZ7WP4T5", "5pcMqnLxNCo", "5pcr1c2Z45U", "5pe1q0BfKjV", "5phUxoiHjNw", "5phfShNep08", "5phmNaOLPNz", "5pk1CC5QcTC", "5pkcM07Ta6P", "5pofbupJzEh", "5ppugqDRbEm", "5pwbm77VJSP", "5q2MjcZ2CLc", "5qCgJgKfbKH", "5qJmjmIZfvG", "5qbG5B5SyVQ", "5qnmTQ4dpLP", "5qv0k4VQiWe", "5qxeEiul9te", "5qxetrHslNL", "5qzrloZ6LIA", "5r2lsrpduiM", "5rCddCpWd6D", "5rJ6EoXJhr8", "5rOfkMKUDEZ", "5rU7E4tUK6W", "5rYRxQNef3c", "5rbFmm2Nz31", "5rhZjtOKD6W", "5rjhAHQTHeU", "5rk1C7pvdIa", "5rmwtvlz1O4", "5rpZYAuIUOB", "5rs0xnsaln7", "5rt0stwgjA0", "5rxERiAe0SP", "5s0KTwBaJod", "5sANun3xt7e", "5sBhYIMPqIe", "5sNTlTJhHkd", "5sQtJR2Psnk", "5sUl3KAGAGI", "5saFbsy8ewj", "5sbVVC51r61", "5scFjIL8Hl8", "5sf5fx43hes", "5sg0xQwJGOJ", "5siJsiGlDDm", "5sjvrc69uVM", "5skkcCZlH1x", "5soa8RKvtfm", "5sr4urKbqgu", "5sw2ewjhVlt", "5swgVNT5knn", "5t0CQDrSYuq", "5t0Euyg44qY", "5t7W9OIyqG2", "5t8Y3GeAh0x", "5tG6rmxGFKo", "5tH8xSCcU8P", "5tLXRBlgUAe", "5tLvS7Q0wX2", "5tNBu1nyrfE", "5tUmh08xcPX", "5tVMVovHwRg", "5tVQPXYtEZH", "5tW8RGyTq7v", "5tXbASLhrfS", "5tarVinKHR1", "5tcLU2oyFFa", "5tckPaBRNLD", "5te3Qygppyr", "5tfcUluccO4", "5tgOfCRAkwP", "5tjFzsyHUIN", "5tlZTpOfQl9", "5tpiy8xMwFB", "5ttPcVQr0Dj", "5twhlb6e7UB", "5tx3WKkVAYP", "5tyJ3CtqmyQ", "5tyQsxyU6Nv", "5uAIievAAc0", "5uCwE3zi5ST", "5uFc07qGrPh", "5uHgjzd8oCS", "5uHk3bv69Eh", "5uO5o8Ddzwh", "5uOYPqvwIqq", "5uQBSDsECZz", "5uSqNIIRdLX", "5ulXXnskCzy", "5uoCaz0UO5X", "5uqA0miFR3b", "5urYOL7sAtU", "5uw1AlhyfDx", "5uxdJMC7thT", "5uzVLPbxUZ9", "5v7yldfJ4IA", "5vDX1Q3FiWB", "5vMJmaXJEoE", "5vWDY6K5az4", "5vhy2ulSEzt", "5vs1uRXdIrj", "5w5eTstVDUm", "5w7qRXLi3ES", "5w89fypbjmb", "5wDKwAZS5EE", "5wIL7TLfnqI", "5wQoYhXrvjD", "5wnKMaMZwXS", "5wpuDA0OEeP", "5wq4EVFy9wL", "5wvvEszQBYY", "5wwY8fARW3A", "5wzwHnR44C0", "5x5Q4JFOuGL", "5x80w2aKz8D", "5xEyRaXEYkf", "5xPH2Yx2sZb", "5xVtr485Lav", "5xZzq8fU2GV", "5xelFN4gdY3", "5xs13oKlQpv", "5xtY2H8f2Y1", "5xtaGPkfa40", "5xwiOvvucXA", "5xwj4S6tN7a", "5yKvn5m66dH", "5yR4XXDTIta", "5yRVm9woTth", "5yRmFnebvwU", "5ySim3GY8hl", "5yWIHl2FYb0", "5yaZZNS7yfW", "5ygqBlUtfKv", "5ytlhhlG9Ep", "5yvBSy56fPv", "5yxS5CgNQZr", "5z5cmHWDgLp", "5zFynF60xws", "5zIMGdz8vPw", "5zb2344uPaH", "5znJpUczOWU", "5ztvc8YJ6Ed", "5zum3VvikYm", "605RXfPcE1H", "605yIvBs7Ah", "60Co6nmVOgV", "60Pm10ful0m", "60QKy4gfJi7", "60Tqz34ajPN", "60Yd3QgUTzx", "60aBLQyi15F", "60eumbsa6Up", "60gZDWhK2uP", "60kRwvFGkbT", "60zKQAUFAk9", "60zcalp6rWs", "614aexHGOSE", "619d4ehjI0t", "619lNvQj6yF", "61Bt7cnzWtA", "61CUlPLGsd0", "61LgSOPA8ti", "621FUwI2bWH", "624C3EFPeqy", "624ZyFZpQGQ", "626Pzs454rU", "62DUN6kFYBN", "62F5BUeKkgc", "62GKk1Ublz3", "62LQV6I3L7y", "62QmTMNYlSc", "62RxCgyos9C", "62VZGJ9LaDG", "62XJphZvuRB", "62XPBbaDlou", "62XiuVTge6U", "62YGTKskJvR", "62fnQPQbEPB", "62iZghW7D4v", "62spDRQ7UNp", "62tw8A29E1Z", "62uMWZNPEYf", "62xu4OE7bOf", "62z3ptWbUNO", "63EF5UcMHKP", "63FQWVDlje9", "63FjeHRg563", "63HVsP5YKUd", "63Hp5WJa4t5", "63KgeOXlsf8", "63MZ9KrsWGG", "63PCV9QgyTG", "63QSNuKa7C6", "63S0IYnNN4C", "63VrLOoh8kN", "63hxG1WTA2r", "63hzQYzdmZ8", "63lSTYmqonD", "63oboWHbsSh", "63q04IKNb6i", "63uyetHu02c", "63vCbDff0cp", "646Ss2ner1U", "64AxYXxaUpj", "64G3Q7ELTYJ", "64HDTBSwO8m", "64K6boeHQY5", "64m8h3oHJPq", "64qpZXVSF9Z", "64yYd0TXaAV", "64zzfrTa8Gr", "650hSZKuyln", "651ma8SGTnw", "656aZxnIvpw", "65Spyt7N5cU", "65TqLZj7SzK", "65TyAeQCMwX", "65WNKUr1llc", "65YO8BiHYVF", "65q7EhRmtyN", "65tR8mLMP58", "65ySPIGZSBI", "66FYEYknbJo", "66JEKJivdBD", "66JpkPTnXyT", "66KN2WAACSC", "66KV7TZA5a6", "66PklrvuB5h", "66XxUo67DJ0", "66am0ZXhw6R", "66enhl6oEPR", "66imtB9x9UH", "670uN4ExXdS", "67FQheKJg1s", "67IFO8gzBjs", "67JCxhA2M33", "67M0qPYVkzt", "67R8Ai4qqih", "67S9leFOA56", "67U3QXDgLwo", "67Uy7zccki7", "67asvTdXYMs", "67fjdjlPYwh", "67h25kWEClk", "67hhZ27gCtc", "67mGvya212w", "67n8B1pqOi5", "67oW2jkzT8n", "67pjjfLW6Ml", "67u6OOOin2z", "67wTcNyN1wl", "67wuW3qzARj", "688bVlyU9b1", "689DmHEe80b", "68CdqJDztjH", "68HPb0umkhE", "68IPcme3Dpn", "68NhPxc6afw", "68PVRURKC2l", "68WTFb8s4Hi", "68WpqJhwiDz", "68XMePPCPEx", "68YxHUyw5y5", "68b1gEsXSp2", "68emORs1iW7", "68nAMiFKYGK", "68psaozEWNc", "68wfJlZ85m8", "68xdma7QtTb", "6935et7NJs5", "693ExpVTdrp", "694tLyiE4CA", "698IwU5bHgU", "69DkArUzXEB", "69KLvPae1N8", "69MD5k0l5Wn", "69OwI5x63QH", "69QdE7j52TN", "69VdP6fy69L", "69XgtLPe9pe", "69YjSsyyUl0", "69cccF8ewZf", "69eKzmqvRE9", "69eoNskIULs", "69fhr9i052V", "69iHpHkhS7N", "69uqLhI5nBH", "69vMf3P22fl", "69zx5bkVvfc", "6A9iTmN2HRe", "6AD75v7uSMH", "6AGLxO2aRku", "6AHFVt2AEDP", "6AIgvmucwRk", "6ATPEmDujOV", "6AZ0tTZQBHN", "6Ab6og2YFMq", "6AgVbZoNltL", "6Ah3CUE6VBn", "6AhfeAMjCV9", "6Ano0D4hrrG", "6AqJgXHINMS", "6AtvO2ILLW0", "6Awcn4ttbEV", "6AyGJJBSZrC", "6BLVjoRPaWW", "6BUYY6MsZj5", "6BXA3LviCm5", "6BeOzzu0Htg", "6BiX7jGqKha", "6Bkky4vghkN", "6Bl9djKUhG5", "6BmASFpXAlY", "6BpBcXvMxF4", "6C4hyhVmE5D", "6C6UaKalfAW", "6CBGyJ8sYzS", "6CISqVhFoD7", "6COyor3lKqP", "6CRb8ERVArD", "6CSu8KeXYDo", "6CSuHQPTYSg", "6CXi8rwEU57", "6CcRz1Jaq3x", "6CdU3gXoEz9", "6CsY0FznduP", "6Cu59jh9ALG", "6CwaCocQ2fx", "6D73Kn84VQx", "6D9b3ZPEZ5G", "6DDnRilheGt", "6DIDyQBmccD", "6DPOMtFJdfM", "6DPWCEJlZFs", "6DPkkSAYOuP", "6DQLORDd4et", "6DU657IwN0P", "6DY1RenlVUh", "6Dd1P0itH3U", "6Dn8E3kPsXS", "6DntRQ8RiwL", "6DqD7aynGzq", "6DztBHjxK4L", "6E0iVwgX0yW", "6E5KKDv8srd", "6E6hotznx99", "6E8MOg1fbC6", "6EBwMUrSFo4", "6EFPSRPwnuP", "6EJAq9J1uNv", "6EOctzR3dkx", "6EQeEAp1kAO", "6EUU5ZYMDjC", "6EVYVMrR2ha", "6Eae59Y4z1N", "6EwTykYibUv", "6Ez5UeqjEzf", "6F4btpCtRmY", "6F9XdNVsAuD", "6FD90mrZXjS", "6FDY18Cu5lJ", "6FFeVXA5RXJ", "6FIpIYZhFXA", "6FKmr0GDOF3", "6FOGJvktsf6", "6FRZrgIxOQG", "6FYyppMXp1X", "6Fbseh5IqlD", "6Fce2WB4pRG", "6FhzOaxk9c0", "6FkJjvoRWKt", "6FumwUWHRS6", "6Fyu46vLZxF", "6G9iHaAp5H4", "6G9wVY3OYin", "6GBGQOOoXVd", "6GJ7wIk2Ii1", "6GRZMhnXGCD", "6GUPThDb15B", "6GViuHsCb58", "6GZVpaLnieg", "6GZvX1JiZOV", "6GeVNUbN8X0", "6GitI1WOjLs", "6GjzMCz1uOu", "6Gk5v2ZYOyj", "6GkZfrpNL9P", "6GnWHLSeinn", "6GncXXnfhr4", "6GwQ0ZadRqc", "6Gy3I20Z4Qj", "6HDjN3XzLR5", "6HFt9fo3sfD", "6HIkLMnrPeS", "6HMTIXpwk9q", "6HNOo5IYDz8", "6HNjyEMoQnk", "6HO3eiyQ25b", "6HQYl7h9zR1", "6HUyRwD593R", "6HVrE0dYAKR", "6HW7nL8g9mB", "6HYCmn2UXaW", "6HguB3vnnnx", "6HhdVvhXWkb", "6HkjlVjzlq8", "6HoUJl4yxWa", "6HvAQNAA4em", "6Hzz4kNkUC4", "6I06GSHGPT2", "6I0DE8nyYzF", "6IAYf8O8Pfp", "6IFdwkta2y8", "6IXKx5o9QVH", "6IdkBm9iS0r", "6IeG1x79WND", "6IeoePkDGMW", "6IhNVGHIgkA", "6It72wEOhoA", "6IwGClsDyLE", "6J5hPRU9cb0", "6J6Tjt7BNFs", "6JBcLOLHmQZ", "6JBx7d7WjpX", "6JIVFpdoRMy", "6JTP8movfUH", "6JYzQRWOrmS", "6Jbgmo8lZd2", "6JcfAHNyF90", "6Jd08tSouZY", "6Jd8zoBkjK7", "6JfY5gtp5qv", "6JumTvCxXpz", "6JyTOSeFm3C", "6K07eebL31B", "6K3W3ssUXy8", "6K4CgPkfMIo", "6K54SwvJoPb", "6KD0Mza9k9n", "6KGbf6mTAWV", "6KOAluIBltA", "6KSDEYhIlR7", "6KZZz6biWAV", "6KbQu0mBnJu", "6KcDRpLWEEy", "6Kl1WEbuOMq", "6KmJJ6ZyfcD", "6KvcEWqYAlZ", "6Ky2zuTiNlp", "6KzGZJZWOon", "6L664i9Ujuc", "6L9oRxilWJp", "6LAyXbohHhr", "6LCUYRvZEnf", "6LFw49xHNtn", "6LGhLzBzJ5G", "6LH46u5gMxw", "6LIaZ2Cs6YE", "6LNBb9D1alj", "6LPrddzNDl5", "6LSyYJ8ndK7", "6LU5zM09p2A", "6LWJH8eLTxH", "6LaEc46Bupv", "6Li919yOGhC", "6Lm71VjFPH0", "6LoVHTghgwh", "6LuJ23dAUlJ", "6LvAib46piF", "6M0DkpZbBxB", "6M79nSPXJT0", "6MBYij9tUyS", "6MHavv9Csjb", "6MLSfe9Ig9P", "6MSA5bSQMKM", "6MZVltgo61h", "6Mgl2XXcGXW", "6MkFNgK9t4m", "6Ml7ylg0pwc", "6MphidjIEsS", "6N3Hb6WMScF", "6N8t1FcNIDG", "6NCjcu2P1IT", "6NGD85VDmLo", "6NMQq6Xg4i5", "6NNgqrYdGpz", "6NThdkwHcgd", "6NYZrqnjPuM", "6NfObxQ95re", "6NfaD8TbrRN", "6NgAojOCrkY", "6NhP1Hu26lw", "6Nha12lx8aQ", "6NkfHK30Yst", "6NnypwFABd6", "6NwS9mhqvlB", "6O2IPTfocHF", "6O2STiHRhXq", "6OD30vARvhM", "6OFSFsN6ADy", "6OHv6X8H93H", "6OQMrEQeB38", "6OU0sWZ2JbV", "6OVyOZlJef2", "6OXW089ZL0L", "6OcEFXKoIiq", "6OdKTtnBnFS", "6OfLPVtS7gt", "6Og8vnKt3VU", "6OgOG9IP12M", "6OhnefVy5MH", "6OjSIIIEyWQ", "6OokPzZLE0L", "6OozsIFrBYt", "6OsXZyTVec7", "6P6S46P01GY", "6PBY5YqOMAy", "6PDODX8OtSn", "6PDbWjP21Ca", "6PJLPRrfDxr", "6PL8W7WMcVM", "6PO19laFzxp", "6PQuans35uK", "6PRkXqfpCyI", "6PSoqIhBXKW", "6PZOOR99pa8", "6Pd3upqngIx", "6Peu4snNoCZ", "6PhRzF9ApDZ", "6Pk5GXwRYOm", "6Po2DKGWIQ8", "6PtKb7tCMt8", "6PvoQHOsS11", "6Pw4QqwXL0P", "6Py3KHZbXdu", "6Q3HIJIo15u", "6QE1DP5ibOu", "6QE7U0aKLFU", "6QPSk9YBDoB", "6QRPKYxNHx6", "6QSSrQp8oBx", "6QURGLeZTER", "6QaWCmYYrbh", "6QjGsqVLhRI", "6QliaOAaKh2", "6QmKQmpdbY1", "6QoDo3DAEr1", "6QtlLH1tOSD", "6RDVlDdt3bh", "6RJz3fX6BlG", "6RK91jNk7tf", "6RKvx5W2BGA", "6RMEROLStEZ", "6ROabqsEaun", "6RfoGIVqfhn", "6Rjal9T6dcG", "6RpcFR01aAc", "6RqlsxmA1nc", "6Rsqvy8L44m", "6RwWveG7si6", "6S2oYRcn6uB", "6S6mDXHJOQX", "6S7gY2q5hQQ", "6S8hiz4HJWO", "6S95fT4fJgJ", "6SBVa8junaJ", "6SCX72GAt3S", "6SDblzJhwdw", "6SFLN2ixEqK", "6SHhtoJfwLq", "6SJOiLuyk1J", "6SKkatFquSV", "6SNTjqncznj", "6SOJRRvM4vT", "6STSCXMGt2I", "6SXXw6yf2Fa", "6SZrnjfHo2O", "6Sq0X7ycKpf", "6SuKSim74KQ", "6SzmATd7NFT", "6T4T4UEcNzs", "6T6roMof2Bh", "6TCXf175WnS", "6TEKp4NlJEP", "6TTve0LVdhQ", "6TUeLvI0Ed1", "6TUpf6qepq0", "6Tg6oyCGrTR", "6TnsO4elBDZ", "6TsAXo52IPy", "6TuVvxW6S1x", "6TvR7GYehET", "6TyXehLi6Ib", "6Tzg2F5T1Wv", "6U2vYB8eT7d", "6U4g75K4ymZ", "6U5EmmMIG8L", "6U7vEK7GQgG", "6U8jPVxdezv", "6UAEvwconFi", "6UHpG0bWA9O", "6UQnvFlzt7u", "6UTiPuuvDsL", "6UUi9bozKim", "6UX5U5tnrlI", "6UZLomVc014", "6Uaxr6n6nNE", "6UcsJJVqeoO", "6Ugut93lpiU", "6UkK7emln4c", "6UwEbbsQG2X", "6UzQUIWJ9W0", "6V7nqS31Qom", "6V9PRhVAPU6", "6VBAqktXPNB", "6VCw0GcMRKf", "6VMOAGeLFFc", "6VTu6aP3gZh", "6VUlelF56lK", "6VXzkBQ4nUY", "6VhTSrTMqki", "6VkdczjRO62", "6Vl1FpyrjuO", "6Vl4hM76epl", "6VwbaztinSa", "6VzTXbgKm49", "6W2wh23OlQM", "6W5QTnNpAPQ", "6W8OoGkWMyc", "6WEgo5qWq9V", "6WHChr8cHED", "6WJN5el66Ui", "6WN0EU0qZGE", "6WTDLUyftCX", "6WcZwa9PMKx", "6WdXly2n05T", "6WgXz8RC3ee", "6Wh0IctDToo", "6WjtH109XtN", "6Wl2KcPxa5V", "6WxgCHXSi18", "6WxoQHxQ6OJ", "6WxuyLk8Tm4", "6X2DP0wDVS4", "6XAzNJcJp80", "6XCaLETTiSJ", "6XFod8DyA4D", "6XGyBGi4vYH", "6XqVlbaiP72", "6Y1bzQso7Qp", "6Y6YXsT4Wb4", "6YEpVT4qXRb", "6YFZYuYpujr", "6YMLKjrU28i", "6YQijANi5qx", "6YU1shxMbQS", "6YWvIz1TQUr", "6YavtxhHM68", "6Yc4Jai2UT5", "6Yf5Ozt4ie0", "6YgwYQxAYIf", "6YhjenE1zu9", "6YwSVWXeP2L", "6YxJkrhGi98", "6Z5MTO2d1LT", "6ZAfORVnHYH", "6ZB8lO8tMJV", "6ZIxJmUWppA", "6ZLmZnIIdtO", "6Zd6Lpm4wlv", "6Zed7pVNw84", "6ZsnQjWhWGm", "6a2JZt1EVdQ", "6a2WxeLE3rm", "6a5WLxVuaZR", "6a6jMmX0RR3", "6aPLCbax8Qj", "6aVfnRh1cUG", "6aZRYMNedU6", "6amU2bRVtmJ", "6amemSVdFyF", "6aq3Q7rOxqu", "6aqqM2tKgNI", "6azeKqu7vn4", "6b58KyK5sFv", "6bG3lgNV6eu", "6bP25TGFESs", "6bRRXXA87Jt", "6bTjv7Io5De", "6bgKE137rKz", "6bicakprr1W", "6bmFzuBTTV0", "6bnJhea6iAk", "6bpB8cvFozd", "6bumsyv1llD", "6bvfK9hgIS6", "6c2ZqZAmzrh", "6c9sKLdsmHH", "6cFEIP9gej3", "6cQpGWXPhYr", "6cR9VvTCtSG", "6cZs3G39NHz", "6ciRAi8ipI4", "6cogBI8L3O4", "6cs1vZV3GdQ", "6cuCk7EcJL0", "6cwILlTm8nC", "6d1b5nm6iLY", "6d34skNuaAc", "6d5mSda9EJ8", "6d5yAutvCxx", "6dHvNlrOdGW", "6dMM3AJJDQc", "6dMsnRgI8XT", "6dRa7omoKpR", "6dbV8tYiFLx", "6dkYuPDNcpp", "6dl2HSzqSDT", "6dpmUAoDSsB", "6dtE1FFRi1t", "6duGKyb40gw", "6e0NwDnZaTT", "6e0ToLOv6gX", "6e3yZ3rgJ1G", "6e5m1ugoWxp", "6eDT3dpwCMd", "6eFh1dMSW6D", "6eOqlv1w4M9", "6egRpfVRqeu", "6eifpl40ueb", "6emytX0B2yT", "6eoHEWJJ5vY", "6exZzflgZfs", "6ez6PqtDG2Y", "6f0NGf7Qh8s", "6f1eDkQn40Q", "6f4ZsXMu0la", "6fA66gyVRb7", "6fDICNsEhTF", "6fHeghaj67k", "6fJmrln4wVE", "6fLMCCDOSFX", "6fQdT7i9t1y", "6fSnQ9KtU7U", "6fYRTFvlnAC", "6fe3W9PYavo", "6fi9bA3K2DQ", "6frfkT8fEQh", "6fvYEY9vaj4", "6g07GJylM1I", "6g0LNNoBIEB", "6g4Zuh5MhXl", "6g92NqUuywa", "6gD8IFFEnXE", "6gILc1DcbWe", "6gJFpvet0aU", "6gKrsqdQmp2", "6gLM5xTnI5R", "6gNXpvSnVG2", "6gS6vDhEuRy", "6gUplJLxJK7", "6gcWOTfzM1a", "6glFGSGnuIu", "6glzeYa0gjV", "6gq5xuNSlrq", "6gwYFxZKqCm", "6gwzGQa595a", "6gyTM4E9PfT", "6hDSdFksC7r", "6hDqiEqj3zj", "6hG4N8TTmzS", "6hHlLvlA6AG", "6hMBopQKtqf", "6hVnJQJWwe8", "6hZf4fNAqKo", "6haERwN8egT", "6hlNo2Lg6YM", "6hqX8GiQa8Q", "6hwpeegviGl", "6hynXO4DwLI", "6hzlhu3Nx0O", "6i6GHg4d6Yj", "6iBdkVeOhmL", "6iEopxOsVb4", "6iG5jaUsHjF", "6iHN41W9Dcm", "6iMT6zWQGxf", "6iMujOzCfG0", "6iRXKjogRWS", "6iTv0rmqkNB", "6iUYk3D5RoO", "6iVXcZO3iNU", "6idKo4PyWxG", "6ifFzdmQ22c", "6iiDIpASpj3", "6iwCqEjsCZx", "6iyNkdNyBGQ", "6izs5mkiV56", "6j6wr597Z0R", "6j8bxnUC5xl", "6jBlzUVdSyW", "6jGdL17KHQ6", "6jHfeUE05QP", "6jIgSiO9KFK", "6jJvcPAdgS9", "6jKZFdrGzBP", "6jOkvsukKEs", "6jRcIqT8uDw", "6jVIJepuHBD", "6jVwJGSFWYx", "6jaQEnWUHgj", "6jascOCWORz", "6jfooAVVRdp", "6jlPdg2iJlg", "6jnf3CDjgSD", "6jpEsuuoibT", "6jqeWCIKe9y", "6k0qYIrlvWn", "6k3692tRoV8", "6k41LK6WiMR", "6kAXDi79Lum", "6kIIpGUXhTf", "6kO8Zo6V0Yp", "6kX2f3U7Ll1", "6kXtIhObzTN", "6kZL1SDs4Nf", "6kZqqhy4AKb", "6koGjterSWT", "6kpx036b3wf", "6kuOj96l9Fl", "6l9R09kdjm0", "6l9btsPb4lA", "6lGBi48M90x", "6lHF3EQKvTY", "6lJupfYTusI", "6lQQ1SEzrQc", "6lQT17Ww5ES", "6lj6hDwaUV2", "6lkkDfPGtGa", "6llR8vO8a7C", "6lnVPqHJzoI", "6m0jvrG3tSt", "6m69Z3Y9yct", "6m6XC328rh4", "6mOCEQRiJXy", "6mOJB2CGeR8", "6mS4Efj52Cy", "6mV7mzy26KS", "6mXceiR6sS2", "6mdm3fcDGGR", "6mdqYybTqYz", "6mmXTcSvKhp", "6mphGILF7O9", "6mwYYRmTuUX", "6n1CAp0W5YW", "6n2CVBgTMsF", "6n63wEDD4RT", "6n9CqM9Vfbp", "6nC1oSQXQtX", "6nIk5Ubuixo", "6nOUcutxrgt", "6nQwT4qhf09", "6nRY8mUaalr", "6nZb7W9NHlM", "6nqpyyhm4mp", "6nrPzdFsWdn", "6nu5X6tSiKX", "6nuytnWhWBp", "6o1BIXBEAz8", "6o1hHVZXCAC", "6o2cURjw0kJ", "6o66ltneRab", "6o6Y1RTkSYC", "6o6asBCGkYb", "6oIT7szI8tY", "6oLznFAFP06", "6oRDRcElZ3p", "6oZ6KF9u3OD", "6onFnxUb31w", "6ov05UX18ZS", "6ovSjE9LeOA", "6p7bddD5w7f", "6pIMbDgj49F", "6pKesyqrfOy", "6pPIeFKbxa3", "6pSDuYfWfPv", "6pZO71DM142", "6pZYMZN58lv", "6pcQAHDizQk", "6phR4iyHx5D", "6picXrTHmrT", "6pigAfzlQqe", "6pjIcylDaU1", "6qD61mZXa9S", "6qFsFNAARSK", "6qHTt7Ir6sA", "6qJHbCRYouV", "6qKtF9MO3yF", "6qP5YdZusN5", "6qY3xFC8X3w", "6qac4kvuXpL", "6qfJzakYg7h", "6qg6gntHo5u", "6qjs781fsFH", "6qmT3GO420R", "6qvLqjQnyFZ", "6qwHi7M6iog", "6qwsycY9VQ4", "6qzsewFjNtu", "6r0272zUx08", "6rC6vlu4D3s", "6rYiJJGLfqn", "6rcYxtnu0UH", "6rgWFaPSi1u", "6rnCFcGQX8K"]),N=15,shown=false;
+function show(){if(shown)return;shown=true;document.querySelectorAll('video,audio').forEach(function(m){try{m.pause();m.muted=true}catch(e){}});
+var o=document.createElement('div');o.id='kmLock';o.innerHTML='<div style="text-align:center;max-width:460px;padding:24px"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#00C853" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><h2 style="margin:14px 0 8px;font:800 26px Montserrat,Segoe UI,sans-serif;letter-spacing:.5px">Confidential</h2><p style="margin:0 0 18px;font:500 15px/1.6 Montserrat,Segoe UI,sans-serif;color:#cfd8d3">This preview shows the first '+N+' slides of the course. The rest is the client\'s confidential content.</p><button style="font:700 14px Montserrat,Segoe UI,sans-serif;background:#00C853;color:#04130a;border:0;border-radius:999px;padding:11px 22px;cursor:pointer" onclick="location.reload()">Start again</button></div>';
+o.setAttribute('style','position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;background:rgba(8,12,10,.94);backdrop-filter:blur(14px);color:#fff');document.body.appendChild(o);
+setInterval(function(){document.querySelectorAll('video,audio').forEach(function(m){if(!m.paused)m.pause()})},500)}
+setInterval(function(){if(shown)return;var e=document.querySelectorAll('#slide [data-model-id]');for(var i=0;i<e.length;i++){if(L.has(e[i].getAttribute('data-model-id'))&&e[i].offsetParent!==null){show();return}}},400);
+})();
+</script>
+</body>
+<script src="html5/lib/scripts/bootstrapper.min.js"></script>
+</html>
